@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 搜索线程选择：写法与弹幕设置页一致（竖排单元格 + selector_cell + cell_label_csl） -->
+<!-- 搜索线程选择：五行上下竖排，等分铺满整个弹窗（根高度固定，交给弹窗包内容） -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/container"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="24dp" />
+    android:layout_height="320dp"
+    android:orientation="vertical" />
