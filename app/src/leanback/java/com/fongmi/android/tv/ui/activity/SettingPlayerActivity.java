@@ -1,1 +1,202 @@
-cGFja2FnZSBjb20uZm9uZ21pLmFuZHJvaWQudHYudWkuYWN0aXZpdHk7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50OwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLlNldHRpbmdzOwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CgppbXBvcnQgYW5kcm9pZHgudmlld2JpbmRpbmcuVmlld0JpbmRpbmc7CgppbXBvcnQgY29tLmZvbmdtaS5hbmRyb2lkLnR2LlI7CmltcG9ydCBjb20uZm9uZ21pLmFuZHJvaWQudHYuZGF0YWJpbmRpbmcuQWN0aXZpdHlTZXR0aW5nUGxheWVyQmluZGluZzsKaW1wb3J0IGNvbS5mb25nbWkuYW5kcm9pZC50di5pbXBsLkJ1ZmZlckxpc3RlbmVyOwppbXBvcnQgY29tLmZvbmdtaS5hbmRyb2lkLnR2LmltcGwuU3BlZWRMaXN0ZW5lcjsKaW1wb3J0IGNvbS5mb25nbWkuYW5kcm9pZC50di5pbXBsLlVhTGlzdGVuZXI7CmltcG9ydCBjb20uZm9uZ21pLmFuZHJvaWQudHYuc2V0dGluZy5QbGF5ZXJTZXR0aW5nOwppbXBvcnQgY29tLmZvbmdtaS5hbmRyb2lkLnR2LnNldHRpbmcuU2V0dGluZzsKaW1wb3J0IGNvbS5mb25nbWkuYW5kcm9pZC50di51aS5iYXNlLkJhc2VBY3Rpdml0eTsKaW1wb3J0IGNvbS5mb25nbWkuYW5kcm9pZC50di51aS5kaWFsb2cuQnVmZmVyRGlhbG9nOwppbXBvcnQgY29tLmZvbmdtaS5hbmRyb2lkLnR2LnVpLmRpYWxvZy5TcGVlZERpYWxvZzsKaW1wb3J0IGNvbS5mb25nbWkuYW5kcm9pZC50di51aS5kaWFsb2cuVWFEaWFsb2c7CmltcG9ydCBjb20uZm9uZ21pLmFuZHJvaWQudHYudXRpbHMuUmVzVXRpbDsKCmltcG9ydCBqYXZhLnRleHQuRGVjaW1hbEZvcm1hdDsKCnB1YmxpYyBjbGFzcyBTZXR0aW5nUGxheWVyQWN0aXZpdHkgZXh0ZW5kcyBCYXNlQWN0aXZpdHkgaW1wbGVtZW50cyBVYUxpc3RlbmVyLCBCdWZmZXJMaXN0ZW5lciwgU3BlZWRMaXN0ZW5lciB7CgogICAgcHJpdmF0ZSBBY3Rpdml0eVNldHRpbmdQbGF5ZXJCaW5kaW5nIG1CaW5kaW5nOwogICAgcHJpdmF0ZSBEZWNpbWFsRm9ybWF0IGZvcm1hdDsKICAgIHByaXZhdGUgU3RyaW5nW10gY2FwdGlvbjsKICAgIHByaXZhdGUgU3RyaW5nW10gcmVuZGVyOwogICAgcHJpdmF0ZSBTdHJpbmdbXSBzY2FsZTsKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc3RhcnQoQWN0aXZpdHkgYWN0aXZpdHkpIHsKICAgICAgICBhY3Rpdml0eS5zdGFydEFjdGl2aXR5KG5ldyBJbnRlbnQoYWN0aXZpdHksIFNldHRpbmdQbGF5ZXJBY3Rpdml0eS5jbGFzcykpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHJvdGVjdGVkIGJvb2xlYW4gY3VzdG9tV2FsbCgpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgcHJpdmF0ZSBTdHJpbmcgZ2V0U3dpdGNoKGJvb2xlYW4gdmFsdWUpIHsKICAgICAgICByZXR1cm4gZ2V0U3RyaW5nKHZhbHVlID8gUi5zdHJpbmcuc2V0dGluZ19vbiA6IFIuc3RyaW5nLnNldHRpbmdfb2ZmKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCBWaWV3QmluZGluZyBnZXRCaW5kaW5nKCkgewogICAgICAgIHJldHVybiBtQmluZGluZyA9IEFjdGl2aXR5U2V0dGluZ1BsYXllckJpbmRpbmcuaW5mbGF0ZShnZXRMYXlvdXRJbmZsYXRlcigpKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIGluaXRWaWV3KEJ1bmRsZSBzYXZlZEluc3RhbmNlU3RhdGUpIHsKICAgICAgICBzZXRWaXNpYmxlKCk7CiAgICAgICAgLy8g5Zu65a6a5pyA5aSn6auY5bqm77ya6L+Z5LiA6aG15pyJIDE1IOS4quiuvue9rumhue+8jOi2heWHuumDqOWIhuWcqOeql+WPo+WGhea7muWKqO+8jAogICAgICAgIC8vIOmBv+WFjeeql+WPo+iiq+WGheWuueaSkemrmOWQjuaKiuacgOWQjuS4gOS4quaMiemSrumhtuWHuuWxj+W5leOAggogICAgICAgIHNldE1heERpYWxvZ0hlaWdodCgwLjVmLCAwLjlmKTsKICAgICAgICBmb3JtYXQgPSBuZXcgRGVjaW1hbEZvcm1hdCgiMC4jIik7CiAgICAgICAgbUJpbmRpbmcucmVuZGVyLnJlcXVlc3RGb2N1cygpOwogICAgICAgIG1CaW5kaW5nLnVhVGV4dC5zZXRUZXh0KFNldHRpbmcuZ2V0VWEoKSk7CiAgICAgICAgbUJpbmRpbmcuYWFjVGV4dC5zZXRUZXh0KGdldFN3aXRjaChQbGF5ZXJTZXR0aW5nLmlzUHJlZmVyQUFDKCkpKTsKICAgICAgICBtQmluZGluZy50dW5uZWxUZXh0LnNldFRleHQoZ2V0U3dpdGNoKFBsYXllclNldHRpbmcuaXNUdW5uZWwoKSkpOwogICAgICAgIG1CaW5kaW5nLmFkYmxvY2tUZXh0LnNldFRleHQoZ2V0U3dpdGNoKFNldHRpbmcuaXNBZGJsb2NrKCkpKTsKICAgICAgICBtQmluZGluZy5zcGVlZFRleHQuc2V0VGV4dChmb3JtYXQuZm9ybWF0KFBsYXllclNldHRpbmcuZ2V0U3BlZWQoKSkpOwogICAgICAgIG1CaW5kaW5nLmJ1ZmZlclRleHQuc2V0VGV4dChTdHJpbmcudmFsdWVPZihQbGF5ZXJTZXR0aW5nLmdldEJ1ZmZlcigpKSk7CiAgICAgICAgbUJpbmRpbmcuYmFja2dyb3VuZFRleHQuc2V0VGV4dChnZXRTd2l0Y2goUGxheWVyU2V0dGluZy5pc0JhY2tncm91bmRPbigpKSk7CiAgICAgICAgbUJpbmRpbmcuYXVkaW9EZWNvZGVUZXh0LnNldFRleHQoZ2V0U3dpdGNoKFBsYXllclNldHRpbmcuaXNBdWRpb1ByZWZlcigpKSk7CiAgICAgICAgbUJpbmRpbmcudmlkZW9EZWNvZGVUZXh0LnNldFRleHQoZ2V0U3dpdGNoKFBsYXllclNldHRpbmcuaXNWaWRlb1ByZWZlcigpKSk7CiAgICAgICAgbUJpbmRpbmcuc2NhbGVUZXh0LnNldFRleHQoKHNjYWxlID0gUmVzVXRpbC5nZXRTdHJpbmdBcnJheShSLmFycmF5LnNlbGVjdF9zY2FsZSkpW1BsYXllclNldHRpbmcuZ2V0U2NhbGUoKV0pOwogICAgICAgIG1CaW5kaW5nLnJlbmRlclRleHQuc2V0VGV4dCgocmVuZGVyID0gUmVzVXRpbC5nZXRTdHJpbmdBcnJheShSLmFycmF5LnNlbGVjdF9yZW5kZXIpKVtQbGF5ZXJTZXR0aW5nLmdldFJlbmRlcigpXSk7CiAgICAgICAgbUJpbmRpbmcuY2FwdGlvblRleHQuc2V0VGV4dCgoY2FwdGlvbiA9IFJlc1V0aWwuZ2V0U3RyaW5nQXJyYXkoUi5hcnJheS5zZWxlY3RfY2FwdGlvbikpW1BsYXllclNldHRpbmcuaXNDYXB0aW9uKCkgPyAxIDogMF0pOwogICAgICAgIG1CaW5kaW5nLmFsd2F5c1RpbWVUZXh0LnNldFRleHQoZ2V0U3dpdGNoKFNldHRpbmcuaXNBbHdheXNUaW1lKCkpKTsKICAgICAgICBtQmluZGluZy5hbHdheXNQcm9ncmVzc1RleHQuc2V0VGV4dChnZXRTd2l0Y2goU2V0dGluZy5pc0Fsd2F5c1Byb2dyZXNzKCkpKTsKICAgICAgICBtQmluZGluZy5hdXRvcGxheVRleHQuc2V0VGV4dChnZXRTd2l0Y2goUGxheWVyU2V0dGluZy5pc0F1dG9wbGF5KCkpKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIGluaXRFdmVudCgpIHsKICAgICAgICBtQmluZGluZy51YS5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6b25VYSk7CiAgICAgICAgbUJpbmRpbmcuYWFjLnNldE9uQ2xpY2tMaXN0ZW5lcih0aGlzOjpzZXRBQUMpOwogICAgICAgIG1CaW5kaW5nLnNjYWxlLnNldE9uQ2xpY2tMaXN0ZW5lcih0aGlzOjpzZXRTY2FsZSk7CiAgICAgICAgbUJpbmRpbmcuc3BlZWQuc2V0T25DbGlja0xpc3RlbmVyKHRoaXM6Om9uU3BlZWQpOwogICAgICAgIG1CaW5kaW5nLmJ1ZmZlci5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6b25CdWZmZXIpOwogICAgICAgIG1CaW5kaW5nLnJlbmRlci5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6c2V0UmVuZGVyKTsKICAgICAgICBtQmluZGluZy50dW5uZWwuc2V0T25DbGlja0xpc3RlbmVyKHRoaXM6OnNldFR1bm5lbCk7CiAgICAgICAgbUJpbmRpbmcuY2FwdGlvbi5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6c2V0Q2FwdGlvbik7CiAgICAgICAgbUJpbmRpbmcuYWRibG9jay5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6c2V0QWRibG9jayk7CiAgICAgICAgbUJpbmRpbmcuY2FwdGlvbi5zZXRPbkxvbmdDbGlja0xpc3RlbmVyKHRoaXM6Om9uQ2FwdGlvbik7CiAgICAgICAgbUJpbmRpbmcuYmFja2dyb3VuZC5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6b25CYWNrZ3JvdW5kKTsKICAgICAgICBtQmluZGluZy5hdWRpb0RlY29kZS5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6c2V0QXVkaW9EZWNvZGUpOwogICAgICAgIG1CaW5kaW5nLnZpZGVvRGVjb2RlLnNldE9uQ2xpY2tMaXN0ZW5lcih0aGlzOjpzZXRWaWRlb0RlY29kZSk7CiAgICAgICAgbUJpbmRpbmcuYWx3YXlzVGltZS5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6c2V0QWx3YXlzVGltZSk7CiAgICAgICAgbUJpbmRpbmcuYWx3YXlzUHJvZ3Jlc3Muc2V0T25DbGlja0xpc3RlbmVyKHRoaXM6OnNldEFsd2F5c1Byb2dyZXNzKTsKICAgICAgICBtQmluZGluZy5hdXRvcGxheS5zZXRPbkNsaWNrTGlzdGVuZXIodGhpczo6c2V0QXV0b3BsYXkpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzZXRWaXNpYmxlKCkgewogICAgICAgIGlmIChQbGF5ZXJTZXR0aW5nLmdldEJhY2tncm91bmQoKSA9PSAyKSBQbGF5ZXJTZXR0aW5nLnB1dEJhY2tncm91bmQoMSk7CiAgICAgICAgbUJpbmRpbmcuY2FwdGlvbi5zZXRWaXNpYmlsaXR5KFBsYXllclNldHRpbmcuaGFzQ2FwdGlvbigpID8gVmlldy5WSVNJQkxFIDogVmlldy5HT05FKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgb25VYShWaWV3IHZpZXcpIHsKICAgICAgICBVYURpYWxvZy5zaG93KHRoaXMpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgc2V0VWEoU3RyaW5nIHVhKSB7CiAgICAgICAgbUJpbmRpbmcudWFUZXh0LnNldFRleHQodWEpOwogICAgICAgIFNldHRpbmcucHV0VWEodWEpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzZXRBQUMoVmlldyB2aWV3KSB7CiAgICAgICAgUGxheWVyU2V0dGluZy5wdXRQcmVmZXJBQUMoIVBsYXllclNldHRpbmcuaXNQcmVmZXJBQUMoKSk7CiAgICAgICAgbUJpbmRpbmcuYWFjVGV4dC5zZXRUZXh0KGdldFN3aXRjaChQbGF5ZXJTZXR0aW5nLmlzUHJlZmVyQUFDKCkpKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgc2V0U2NhbGUoVmlldyB2aWV3KSB7CiAgICAgICAgaW50IGluZGV4ID0gKFBsYXllclNldHRpbmcuZ2V0U2NhbGUoKSArIDEpICUgc2NhbGUubGVuZ3RoOwogICAgICAgIG1CaW5kaW5nLnNjYWxlVGV4dC5zZXRUZXh0KHNjYWxlW2luZGV4XSk7CiAgICAgICAgUGxheWVyU2V0dGluZy5wdXRTY2FsZShpbmRleCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIG9uU3BlZWQoVmlldyB2aWV3KSB7CiAgICAgICAgU3BlZWREaWFsb2cuc2hvdyh0aGlzKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIHNldFNwZWVkKGZsb2F0IHNwZWVkKSB7CiAgICAgICAgbUJpbmRpbmcuc3BlZWRUZXh0LnNldFRleHQoZm9ybWF0LmZvcm1hdChzcGVlZCkpOwogICAgICAgIFBsYXllclNldHRpbmcucHV0U3BlZWQoc3BlZWQpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBvbkJ1ZmZlcihWaWV3IHZpZXcpIHsKICAgICAgICBCdWZmZXJEaWFsb2cuc2hvdyh0aGlzKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIHNldEJ1ZmZlcihpbnQgdGltZXMpIHsKICAgICAgICBtQmluZGluZy5idWZmZXJUZXh0LnNldFRleHQoU3RyaW5nLnZhbHVlT2YodGltZXMpKTsKICAgICAgICBQbGF5ZXJTZXR0aW5nLnB1dEJ1ZmZlcih0aW1lcyk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldFJlbmRlcihWaWV3IHZpZXcpIHsKICAgICAgICBpZiAoUGxheWVyU2V0dGluZy5pc1R1bm5lbCgpICYmIFBsYXllclNldHRpbmcuZ2V0UmVuZGVyKCkgPT0gMCkgc2V0VHVubmVsKHZpZXcpOwogICAgICAgIGludCBpbmRleCA9IChQbGF5ZXJTZXR0aW5nLmdldFJlbmRlcigpICsgMSkgJSByZW5kZXIubGVuZ3RoOwogICAgICAgIG1CaW5kaW5nLnJlbmRlclRleHQuc2V0VGV4dChyZW5kZXJbaW5kZXhdKTsKICAgICAgICBQbGF5ZXJTZXR0aW5nLnB1dFJlbmRlcihpbmRleCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldFR1bm5lbChWaWV3IHZpZXcpIHsKICAgICAgICBQbGF5ZXJTZXR0aW5nLnB1dFR1bm5lbCghUGxheWVyU2V0dGluZy5pc1R1bm5lbCgpKTsKICAgICAgICBtQmluZGluZy50dW5uZWxUZXh0LnNldFRleHQoZ2V0U3dpdGNoKFBsYXllclNldHRpbmcuaXNUdW5uZWwoKSkpOwogICAgICAgIGlmIChQbGF5ZXJTZXR0aW5nLmlzVHVubmVsKCkgJiYgUGxheWVyU2V0dGluZy5nZXRSZW5kZXIoKSA9PSAxKSBzZXRSZW5kZXIodmlldyk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldENhcHRpb24oVmlldyB2aWV3KSB7CiAgICAgICAgUGxheWVyU2V0dGluZy5wdXRDYXB0aW9uKCFQbGF5ZXJTZXR0aW5nLmlzQ2FwdGlvbigpKTsKICAgICAgICBtQmluZGluZy5jYXB0aW9uVGV4dC5zZXRUZXh0KGNhcHRpb25bUGxheWVyU2V0dGluZy5pc0NhcHRpb24oKSA/IDEgOiAwXSk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldEFkYmxvY2soVmlldyB2aWV3KSB7CiAgICAgICAgU2V0dGluZy5wdXRBZGJsb2NrKCFTZXR0aW5nLmlzQWRibG9jaygpKTsKICAgICAgICBtQmluZGluZy5hZGJsb2NrVGV4dC5zZXRUZXh0KGdldFN3aXRjaChTZXR0aW5nLmlzQWRibG9jaygpKSk7CiAgICB9CgogICAgcHJpdmF0ZSBib29sZWFuIG9uQ2FwdGlvbihWaWV3IHZpZXcpIHsKICAgICAgICBpZiAoUGxheWVyU2V0dGluZy5pc0NhcHRpb24oKSkgc3RhcnRBY3Rpdml0eShuZXcgSW50ZW50KFNldHRpbmdzLkFDVElPTl9DQVBUSU9OSU5HX1NFVFRJTkdTKSk7CiAgICAgICAgcmV0dXJuIFBsYXllclNldHRpbmcuaXNDYXB0aW9uKCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldEF1ZGlvRGVjb2RlKFZpZXcgdmlldykgewogICAgICAgIFBsYXllclNldHRpbmcucHV0QXVkaW9QcmVmZXIoIVBsYXllclNldHRpbmcuaXNBdWRpb1ByZWZlcigpKTsKICAgICAgICBtQmluZGluZy5hdWRpb0RlY29kZVRleHQuc2V0VGV4dChnZXRTd2l0Y2goUGxheWVyU2V0dGluZy5pc0F1ZGlvUHJlZmVyKCkpKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgc2V0VmlkZW9EZWNvZGUoVmlldyB2aWV3KSB7CiAgICAgICAgUGxheWVyU2V0dGluZy5wdXRWaWRlb1ByZWZlcighUGxheWVyU2V0dGluZy5pc1ZpZGVvUHJlZmVyKCkpOwogICAgICAgIG1CaW5kaW5nLnZpZGVvRGVjb2RlVGV4dC5zZXRUZXh0KGdldFN3aXRjaChQbGF5ZXJTZXR0aW5nLmlzVmlkZW9QcmVmZXIoKSkpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBvbkJhY2tncm91bmQoVmlldyB2aWV3KSB7CiAgICAgICAgUGxheWVyU2V0dGluZy5wdXRCYWNrZ3JvdW5kKFBsYXllclNldHRpbmcuaXNCYWNrZ3JvdW5kT24oKSA/IDAgOiAxKTsKICAgICAgICBtQmluZGluZy5iYWNrZ3JvdW5kVGV4dC5zZXRUZXh0KGdldFN3aXRjaChQbGF5ZXJTZXR0aW5nLmlzQmFja2dyb3VuZE9uKCkpKTsKICAgIH0KCgoKICAgIHByaXZhdGUgdm9pZCBzZXRBbHdheXNUaW1lKFZpZXcgdmlldykgewogICAgICAgIFNldHRpbmcucHV0QWx3YXlzVGltZSghU2V0dGluZy5pc0Fsd2F5c1RpbWUoKSk7CiAgICAgICAgbUJpbmRpbmcuYWx3YXlzVGltZVRleHQuc2V0VGV4dChnZXRTd2l0Y2goU2V0dGluZy5pc0Fsd2F5c1RpbWUoKSkpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzZXRBbHdheXNQcm9ncmVzcyhWaWV3IHZpZXcpIHsKICAgICAgICBTZXR0aW5nLnB1dEFsd2F5c1Byb2dyZXNzKCFTZXR0aW5nLmlzQWx3YXlzUHJvZ3Jlc3MoKSk7CiAgICAgICAgbUJpbmRpbmcuYWx3YXlzUHJvZ3Jlc3NUZXh0LnNldFRleHQoZ2V0U3dpdGNoKFNldHRpbmcuaXNBbHdheXNQcm9ncmVzcygpKSk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldEF1dG9wbGF5KFZpZXcgdmlldykgewogICAgICAgIFBsYXllclNldHRpbmcucHV0QXV0b3BsYXkoIVBsYXllclNldHRpbmcuaXNBdXRvcGxheSgpKTsKICAgICAgICBtQmluZGluZy5hdXRvcGxheVRleHQuc2V0VGV4dChnZXRTd2l0Y2goUGxheWVyU2V0dGluZy5pc0F1dG9wbGF5KCkpKTsKICAgIH0KfQo=
+package com.fongmi.android.tv.ui.activity;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.os.Bundle;
+import android.provider.Settings;
+import android.view.View;
+
+import androidx.viewbinding.ViewBinding;
+
+import com.fongmi.android.tv.R;
+import com.fongmi.android.tv.databinding.ActivitySettingPlayerBinding;
+import com.fongmi.android.tv.impl.BufferListener;
+import com.fongmi.android.tv.impl.SpeedListener;
+import com.fongmi.android.tv.impl.UaListener;
+import com.fongmi.android.tv.setting.PlayerSetting;
+import com.fongmi.android.tv.setting.Setting;
+import com.fongmi.android.tv.ui.base.BaseActivity;
+import com.fongmi.android.tv.ui.dialog.BufferDialog;
+import com.fongmi.android.tv.ui.dialog.SpeedDialog;
+import com.fongmi.android.tv.ui.dialog.UaDialog;
+import com.fongmi.android.tv.utils.ResUtil;
+
+import java.text.DecimalFormat;
+
+public class SettingPlayerActivity extends BaseActivity implements UaListener, BufferListener, SpeedListener {
+
+    private ActivitySettingPlayerBinding mBinding;
+    private DecimalFormat format;
+    private String[] caption;
+    private String[] render;
+    private String[] scale;
+
+    public static void start(Activity activity) {
+        activity.startActivity(new Intent(activity, SettingPlayerActivity.class));
+    }
+
+    @Override
+    protected boolean customWall() {
+        return false;
+    }
+
+    private String getSwitch(boolean value) {
+        return getString(value ? R.string.setting_on : R.string.setting_off);
+    }
+
+    @Override
+    protected ViewBinding getBinding() {
+        return mBinding = ActivitySettingPlayerBinding.inflate(getLayoutInflater());
+    }
+
+    @Override
+    protected void initView(Bundle savedInstanceState) {
+        setVisible();
+        // 固定最大高度：这一页有 15 个设置项，超出部分在窗口内滚动，
+        // 避免窗口被内容撑高后把最后一个按钮顶出屏幕。
+        setMaxDialogHeight(0.5f, 0.9f);
+        format = new DecimalFormat("0.#");
+        mBinding.render.requestFocus();
+        mBinding.uaText.setText(Setting.getUa());
+        mBinding.aacText.setText(getSwitch(PlayerSetting.isPreferAAC()));
+        mBinding.tunnelText.setText(getSwitch(PlayerSetting.isTunnel()));
+        mBinding.adblockText.setText(getSwitch(Setting.isAdblock()));
+        mBinding.speedText.setText(format.format(PlayerSetting.getSpeed()));
+        mBinding.bufferText.setText(String.valueOf(PlayerSetting.getBuffer()));
+        mBinding.backgroundText.setText(getSwitch(PlayerSetting.isBackgroundOn()));
+        mBinding.audioDecodeText.setText(getSwitch(PlayerSetting.isAudioPrefer()));
+        mBinding.videoDecodeText.setText(getSwitch(PlayerSetting.isVideoPrefer()));
+        mBinding.scaleText.setText((scale = ResUtil.getStringArray(R.array.select_scale))[PlayerSetting.getScale()]);
+        mBinding.renderText.setText((render = ResUtil.getStringArray(R.array.select_render))[PlayerSetting.getRender()]);
+        mBinding.captionText.setText((caption = ResUtil.getStringArray(R.array.select_caption))[PlayerSetting.isCaption() ? 1 : 0]);
+        mBinding.alwaysTimeText.setText(getSwitch(Setting.isAlwaysTime()));
+        mBinding.alwaysProgressText.setText(getSwitch(Setting.isAlwaysProgress()));
+        mBinding.autoplayText.setText(getSwitch(PlayerSetting.isAutoplay()));
+    }
+
+    @Override
+    protected void initEvent() {
+        mBinding.ua.setOnClickListener(this::onUa);
+        mBinding.aac.setOnClickListener(this::setAAC);
+        mBinding.scale.setOnClickListener(this::setScale);
+        mBinding.speed.setOnClickListener(this::onSpeed);
+        mBinding.buffer.setOnClickListener(this::onBuffer);
+        mBinding.render.setOnClickListener(this::setRender);
+        mBinding.tunnel.setOnClickListener(this::setTunnel);
+        mBinding.caption.setOnClickListener(this::setCaption);
+        mBinding.adblock.setOnClickListener(this::setAdblock);
+        mBinding.caption.setOnLongClickListener(this::onCaption);
+        mBinding.background.setOnClickListener(this::onBackground);
+        mBinding.audioDecode.setOnClickListener(this::setAudioDecode);
+        mBinding.videoDecode.setOnClickListener(this::setVideoDecode);
+        mBinding.alwaysTime.setOnClickListener(this::setAlwaysTime);
+        mBinding.alwaysProgress.setOnClickListener(this::setAlwaysProgress);
+        mBinding.autoplay.setOnClickListener(this::setAutoplay);
+    }
+
+    private void setVisible() {
+        if (PlayerSetting.getBackground() == 2) PlayerSetting.putBackground(1);
+        mBinding.caption.setVisibility(PlayerSetting.hasCaption() ? View.VISIBLE : View.GONE);
+    }
+
+    private void onUa(View view) {
+        UaDialog.show(this);
+    }
+
+    @Override
+    public void setUa(String ua) {
+        mBinding.uaText.setText(ua);
+        Setting.putUa(ua);
+    }
+
+    private void setAAC(View view) {
+        PlayerSetting.putPreferAAC(!PlayerSetting.isPreferAAC());
+        mBinding.aacText.setText(getSwitch(PlayerSetting.isPreferAAC()));
+    }
+
+    private void setScale(View view) {
+        int index = (PlayerSetting.getScale() + 1) % scale.length;
+        mBinding.scaleText.setText(scale[index]);
+        PlayerSetting.putScale(index);
+    }
+
+    private void onSpeed(View view) {
+        SpeedDialog.show(this);
+    }
+
+    @Override
+    public void setSpeed(float speed) {
+        mBinding.speedText.setText(format.format(speed));
+        PlayerSetting.putSpeed(speed);
+    }
+
+    private void onBuffer(View view) {
+        BufferDialog.show(this);
+    }
+
+    @Override
+    public void setBuffer(int times) {
+        mBinding.bufferText.setText(String.valueOf(times));
+        PlayerSetting.putBuffer(times);
+    }
+
+    private void setRender(View view) {
+        if (PlayerSetting.isTunnel() && PlayerSetting.getRender() == 0) setTunnel(view);
+        int index = (PlayerSetting.getRender() + 1) % render.length;
+        mBinding.renderText.setText(render[index]);
+        PlayerSetting.putRender(index);
+    }
+
+    private void setTunnel(View view) {
+        PlayerSetting.putTunnel(!PlayerSetting.isTunnel());
+        mBinding.tunnelText.setText(getSwitch(PlayerSetting.isTunnel()));
+        if (PlayerSetting.isTunnel() && PlayerSetting.getRender() == 1) setRender(view);
+    }
+
+    private void setCaption(View view) {
+        PlayerSetting.putCaption(!PlayerSetting.isCaption());
+        mBinding.captionText.setText(caption[PlayerSetting.isCaption() ? 1 : 0]);
+    }
+
+    private void setAdblock(View view) {
+        Setting.putAdblock(!Setting.isAdblock());
+        mBinding.adblockText.setText(getSwitch(Setting.isAdblock()));
+    }
+
+    private boolean onCaption(View view) {
+        if (PlayerSetting.isCaption()) startActivity(new Intent(Settings.ACTION_CAPTIONING_SETTINGS));
+        return PlayerSetting.isCaption();
+    }
+
+    private void setAudioDecode(View view) {
+        PlayerSetting.putAudioPrefer(!PlayerSetting.isAudioPrefer());
+        mBinding.audioDecodeText.setText(getSwitch(PlayerSetting.isAudioPrefer()));
+    }
+
+    private void setVideoDecode(View view) {
+        PlayerSetting.putVideoPrefer(!PlayerSetting.isVideoPrefer());
+        mBinding.videoDecodeText.setText(getSwitch(PlayerSetting.isVideoPrefer()));
+    }
+
+    private void onBackground(View view) {
+        PlayerSetting.putBackground(PlayerSetting.isBackgroundOn() ? 0 : 1);
+        mBinding.backgroundText.setText(getSwitch(PlayerSetting.isBackgroundOn()));
+    }
+
+
+
+    private void setAlwaysTime(View view) {
+        Setting.putAlwaysTime(!Setting.isAlwaysTime());
+        mBinding.alwaysTimeText.setText(getSwitch(Setting.isAlwaysTime()));
+    }
+
+    private void setAlwaysProgress(View view) {
+        Setting.putAlwaysProgress(!Setting.isAlwaysProgress());
+        mBinding.alwaysProgressText.setText(getSwitch(Setting.isAlwaysProgress()));
+    }
+
+    private void setAutoplay(View view) {
+        PlayerSetting.putAutoplay(!PlayerSetting.isAutoplay());
+        mBinding.autoplayText.setText(getSwitch(PlayerSetting.isAutoplay()));
+    }
+}
