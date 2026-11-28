@@ -15,6 +15,7 @@ public class SearchThreadAdapter extends RecyclerView.Adapter<SearchThreadAdapte
     private final OnClickListener listener;
     private final List<String> mItems;
     private int select;
+    private int itemHeight;
 
     public SearchThreadAdapter(OnClickListener listener, List<String> items, int select) {
         this.listener = listener;
@@ -34,6 +35,12 @@ public class SearchThreadAdapter extends RecyclerView.Adapter<SearchThreadAdapte
         return select;
     }
 
+    /** 统一行高：由弹窗高度按数量均分后下发，让按钮铺满整个弹窗。 */
+    public void setItemHeight(int itemHeight) {
+        this.itemHeight = itemHeight;
+        notifyDataSetChanged();
+    }
+
     @Override
     public int getItemCount() {
         return mItems.size();
@@ -48,6 +55,11 @@ public class SearchThreadAdapter extends RecyclerView.Adapter<SearchThreadAdapte
     @Override
     public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
         String item = mItems.get(position);
+        if (itemHeight > 0) {
+            ViewGroup.LayoutParams params = holder.binding.text.getLayoutParams();
+            params.height = itemHeight;
+            holder.binding.text.setLayoutParams(params);
+        }
         holder.binding.text.setText(item);
         holder.binding.text.setSelected(select == position);
         holder.binding.text.setOnClickListener(v -> listener.onItemClick(item));
