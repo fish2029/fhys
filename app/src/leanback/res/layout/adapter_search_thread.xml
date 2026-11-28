@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 搜索线程选项 -->
-<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- 搜索线程选项：写法与弹幕设置一致（MaterialTextView + cell_label_csl） -->
+<com.google.android.material.textview.MaterialTextView xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/text"
     android:layout_width="match_parent"
     android:layout_height="48dp"
@@ -8,4 +8,5 @@
     android:ellipsize="end"
     android:gravity="center"
     android:maxLines="1"
+    android:textColor="@color/cell_label_csl"
     android:textSize="14sp" />
