@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 搜索线程选择：五个按钮在弹窗内等分铺满 -->
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/container"
+<!-- 搜索线程选择：根高度 wrap_content + maxHeight，避免 match_parent 在弹窗里被撑成整屏 -->
+<com.fongmi.android.tv.ui.custom.CustomRecyclerView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/recycler"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:paddingBottom="20dp"
-    android:paddingTop="20dp" />
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:overScrollMode="never"
+    android:padding="24dp"
+    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+    app:maxHeight="360dp"
+    tools:itemCount="5"
+    tools:listitem="@layout/adapter_search_thread" />
