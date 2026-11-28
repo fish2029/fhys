@@ -52,12 +52,9 @@ public class SearchThreadDialog extends BaseAlertDialog {
     protected void initView() {
         binding.container.removeAllViews();
         LayoutInflater inflater = getLayoutInflater();
-        int gap = ResUtil.dp2px(6);
         for (int i = 0; i < THREADS.size(); i++) {
             TextView item = (TextView) inflater.inflate(com.fongmi.android.tv.R.layout.adapter_search_thread, binding.container, false);
-            LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, ResUtil.dp2px(56), 1f);
-            params.setMargins(gap, 0, gap, 0);
-            item.setLayoutParams(params);
+            item.setLayoutParams(new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
             String value = THREADS.get(i);
             item.setText(value);
             item.setSelected(i == index);
@@ -81,11 +78,15 @@ public class SearchThreadDialog extends BaseAlertDialog {
         }
     }
 
-    /** 宽 62% 屏宽，高度按内容（一行按钮），水平垂直居中。 */
+    /**
+     * 上下竖排五行等分铺满：宽 50% 屏宽、高 60% 屏高，水平垂直居中。
+     * 高度只按比例取，不再和内容估算值取小——之前 min() 取到偏小的高度，
+     * 五行被 weight 硬塞进去，就是「挤在一起变形」的原因。
+     */
     private void adjustWindow(Window window) {
         WindowManager.LayoutParams params = window.getAttributes();
-        params.width = (int) (ResUtil.getScreenWidth() * 0.62f);
-        params.height = WindowManager.LayoutParams.WRAP_CONTENT;
+        params.width = (int) (ResUtil.getScreenWidth() * 0.5f);
+        params.height = (int) (ResUtil.getScreenHeight() * 0.6f);
         params.gravity = Gravity.CENTER;
         window.setAttributes(params);
     }
