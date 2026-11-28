@@ -68,27 +68,33 @@ public class SearchThreadDialog extends BaseAlertDialog implements SearchThreadA
     @Override
     public void onStart() {
         super.onStart();
-        setWidth(0.4f);
-        // 弹窗背景与设置页同款渐变（星河霓虹）+ 四角圆角，等比缩小
+        // 弹窗背景与设置页同款渐变（星河霓虹）+ 四角圆角
         if (getDialog() != null && getDialog().getWindow() != null) {
             Window window = getDialog().getWindow();
             window.setBackgroundDrawableResource(com.fongmi.android.tv.R.drawable.bg_dialog_search_thread);
-            centerVertically(window);
+            adjustWindow(window);
         }
     }
 
-    /** 按内容高度手动计算 y，确保垂直居中（部分 TV 上仅设 gravity 不稳）。 */
-    private void centerVertically(Window window) {
+    /**
+     * 按内容实际高度设置窗口，并限制最大高度为屏幕 60%。
+     * 手机/模拟器上内容矮，窗口按内容撑开；TV 上 AutoSize 放大后内容会超过屏幕，
+     * 这里封顶并交给内部 RecyclerView 滚动，避免弹窗铺满整屏且保持居中。
+     */
+    private void adjustWindow(Window window) {
         View decor = window.getDecorView();
         decor.getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserver.OnGlobalLayoutListener() {
             @Override
             public void onGlobalLayout() {
                 decor.getViewTreeObserver().removeOnGlobalLayoutListener(this);
-                int height = decor.getHeight();
-                if (height <= 0) return;
+                if (binding == null || binding.recycler == null) return;
+                int content = binding.recycler.getHeight();
+                if (content <= 0) return;
+                int maxHeight = (int) (ResUtil.getScreenHeight() * 0.6f);
                 WindowManager.LayoutParams params = window.getAttributes();
-                params.gravity = Gravity.CENTER_HORIZONTAL | Gravity.TOP;
-                params.y = Math.max(0, (ResUtil.getScreenHeight() - height) / 2);
+                params.width = (int) (ResUtil.getScreenWidth() * 0.4f);
+                params.height = Math.min(content, maxHeight);
+                params.gravity = Gravity.CENTER;
                 window.setAttributes(params);
             }
         });
