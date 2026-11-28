@@ -36,14 +36,12 @@ import com.fongmi.android.tv.ui.dialog.DoubanDialog;
 import com.fongmi.android.tv.ui.dialog.HistoryDialog;
 import com.fongmi.android.tv.ui.dialog.LiveDialog;
 import com.fongmi.android.tv.ui.dialog.RestoreDialog;
-import com.fongmi.android.tv.ui.dialog.SearchThreadDialog;
 import com.fongmi.android.tv.ui.dialog.WebDavDialog;
 import com.fongmi.android.tv.ui.dialog.SiteDialog;
 import com.fongmi.android.tv.utils.FileUtil;
 import com.fongmi.android.tv.utils.Notify;
 import com.fongmi.android.tv.utils.PermissionUtil;
 import com.fongmi.android.tv.utils.ResUtil;
-import com.fongmi.android.tv.utils.Task;
 import com.github.catvod.bean.Doh;
 import com.github.catvod.net.OkHttp;
 
@@ -53,12 +51,11 @@ import org.greenrobot.eventbus.ThreadMode;
 import java.util.ArrayList;
 import java.util.List;
 
-public class SettingActivity extends BaseActivity implements ConfigListener, SiteListener, LiveListener, DohDialog.Listener, DoubanListener, SearchThreadDialog.Listener {
+public class SettingActivity extends BaseActivity implements ConfigListener, SiteListener, LiveListener, DohDialog.Listener, DoubanListener {
 
     private ActivitySettingBinding mBinding;
     private String[] size;
     private String[] search;
-    private static final String[] THREADS = {"12", "16", "24", "36", "48"};
 
     public static void start(Activity activity) {
         activity.startActivity(new Intent(activity, SettingActivity.class));
@@ -144,6 +141,13 @@ public class SettingActivity extends BaseActivity implements ConfigListener, Sit
         mBinding.wallDefault.setOnClickListener(this::setWallDefault);
         mBinding.wallRefresh.setOnClickListener(this::setWallRefresh);
         mBinding.wallRefresh.setOnLongClickListener(this::onWallHistory);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // 搜索线程改在独立弹窗页里选，返回后刷新设置页上的数值
+        mBinding.reloadText.setText(String.valueOf(Setting.getSearchThreads()));
     }
 
     @Override
@@ -257,22 +261,7 @@ public class SettingActivity extends BaseActivity implements ConfigListener, Sit
     }
 
     private void onReload(View view) {
-        SearchThreadDialog.create().index(getThreadIndex()).show(this);
-    }
-
-    private int getThreadIndex() {
-        int threads = Setting.getSearchThreads();
-        for (int i = 0; i < THREADS.length; i++) {
-            if (Integer.parseInt(THREADS[i]) == threads) return i;
-        }
-        return 2; // 默认 24
-    }
-
-    @Override
-    public void setSearchThreads(int threads) {
-        Setting.putSearchThreads(threads);
-        Task.setSearchThreads(threads);
-        mBinding.reloadText.setText(String.valueOf(threads));
+        SearchThreadActivity.start(this);
     }
 
     private void setWallDefault(View view) {
