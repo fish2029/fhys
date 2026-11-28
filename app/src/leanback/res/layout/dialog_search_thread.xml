@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 搜索线程选择：列表填满整个弹窗，五项平分高度 -->
-<com.fongmi.android.tv.ui.custom.CustomRecyclerView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/recycler"
+<!-- 搜索线程选择：五个按钮在弹窗内等分铺满 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/container"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:clipToPadding="false"
-    android:gravity="center_vertical"
     android:orientation="vertical"
-    android:overScrollMode="never"
     android:paddingBottom="20dp"
-    android:paddingTop="20dp"
-    app:spanCount="1" />
+    android:paddingTop="20dp" />
