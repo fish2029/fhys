@@ -52,9 +52,9 @@ public class SettingPlayerActivity extends BaseActivity implements UaListener, B
     @Override
     protected void initView(Bundle savedInstanceState) {
         setVisible();
-        // 固定最大高度：这一页有 15 个设置项，超出部分在窗口内滚动，
-        // 避免窗口被内容撑高后把最后一个按钮顶出屏幕。
-        setMaxDialogHeight(0.5f, 0.9f);
+        // 与弹幕设置等同款：宽度按屏宽比例、高度按内容自适应、水平垂直居中，
+        // 内容过长交给内部 NestedScrollView 滚动，不再固定 90% 屏高把窗口撑满。
+        setDialogWindow(0.5f);
         format = new DecimalFormat("0.#");
         mBinding.render.requestFocus();
         mBinding.uaText.setText(Setting.getUa());
