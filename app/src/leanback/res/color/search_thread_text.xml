@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 搜索线程按钮文字色：聚焦/选中（亮青/亮紫底）用深紫墨，默认用主文字色 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/nf_on_focus" android:state_focused="true" />
+    <item android:color="@color/nf_on_focus" android:state_selected="true" />
+    <item android:color="@color/nf_text" />
+</selector>
