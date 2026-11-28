@@ -11,7 +11,6 @@ import androidx.viewbinding.ViewBinding;
 
 import com.fongmi.android.tv.databinding.DialogSearchThreadBinding;
 import com.fongmi.android.tv.ui.adapter.SearchThreadAdapter;
-import com.fongmi.android.tv.ui.custom.SpaceItemDecoration;
 import com.fongmi.android.tv.utils.ResUtil;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
@@ -55,7 +54,6 @@ public class SearchThreadDialog extends BaseAlertDialog implements SearchThreadA
         adapter = new SearchThreadAdapter(this, THREADS, index);
         binding.recycler.setAdapter(adapter);
         binding.recycler.setHasFixedSize(true);
-        binding.recycler.addItemDecoration(new SpaceItemDecoration(1, 16));
         binding.recycler.post(() -> binding.recycler.scrollToPosition(adapter.getSelect()));
     }
 
@@ -77,25 +75,29 @@ public class SearchThreadDialog extends BaseAlertDialog implements SearchThreadA
     }
 
     /**
-     * 按内容实际高度设置窗口，并限制最大高度为屏幕 60%。
-     * 手机/模拟器上内容矮，窗口按内容撑开；TV 上 AutoSize 放大后内容会超过屏幕，
-     * 这里封顶并交给内部 RecyclerView 滚动，避免弹窗铺满整屏且保持居中。
+     * 弹窗宽 40% 屏宽；高在「原内容高 344dp」与「60% 屏高」之间取小，
+     * 然后让五个按钮在该高度内均分、正好铺满整个弹窗。
      */
     private void adjustWindow(Window window) {
+        int width = (int) (ResUtil.getScreenWidth() * 0.4f);
+        int content = ResUtil.dp2px(344);
+        int maxHeight = (int) (ResUtil.getScreenHeight() * 0.6f);
+        WindowManager.LayoutParams params = window.getAttributes();
+        params.width = width;
+        params.height = Math.min(content, maxHeight);
+        params.gravity = Gravity.CENTER;
+        window.setAttributes(params);
+
         View decor = window.getDecorView();
         decor.getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserver.OnGlobalLayoutListener() {
             @Override
             public void onGlobalLayout() {
                 decor.getViewTreeObserver().removeOnGlobalLayoutListener(this);
-                if (binding == null || binding.recycler == null) return;
-                int content = binding.recycler.getHeight();
-                if (content <= 0) return;
-                int maxHeight = (int) (ResUtil.getScreenHeight() * 0.6f);
-                WindowManager.LayoutParams params = window.getAttributes();
-                params.width = (int) (ResUtil.getScreenWidth() * 0.4f);
-                params.height = Math.min(content, maxHeight);
-                params.gravity = Gravity.CENTER;
-                window.setAttributes(params);
+                if (binding == null || binding.recycler == null || adapter == null) return;
+                int padding = binding.recycler.getPaddingTop() + binding.recycler.getPaddingBottom();
+                int height = binding.recycler.getHeight() - padding;
+                int count = adapter.getItemCount();
+                if (height > 0 && count > 0) adapter.setItemHeight(height / count);
             }
         });
     }
