@@ -1,23 +1,28 @@
 package com.fongmi.android.tv.ui.dialog;
 
+import android.view.Gravity;
+import android.view.LayoutInflater;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+
 import androidx.fragment.app.FragmentActivity;
 import androidx.viewbinding.ViewBinding;
 
 import com.fongmi.android.tv.databinding.DialogSearchThreadBinding;
-import com.fongmi.android.tv.ui.adapter.SearchThreadAdapter;
-import com.fongmi.android.tv.ui.custom.SpaceItemDecoration;
+import com.fongmi.android.tv.utils.ResUtil;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
 import java.util.Arrays;
 import java.util.List;
 
-public class SearchThreadDialog extends BaseAlertDialog implements SearchThreadAdapter.OnClickListener {
+public class SearchThreadDialog extends BaseAlertDialog {
 
     // 固定五个选项
     private static final List<String> THREADS = Arrays.asList("12", "16", "24", "36", "48");
 
     private DialogSearchThreadBinding binding;
-    private SearchThreadAdapter adapter;
     private int index;
 
     public static SearchThreadDialog create() {
@@ -45,15 +50,23 @@ public class SearchThreadDialog extends BaseAlertDialog implements SearchThreadA
 
     @Override
     protected void initView() {
-        adapter = new SearchThreadAdapter(this, THREADS, index);
-        binding.recycler.setAdapter(adapter);
-        binding.recycler.setHasFixedSize(true);
-        binding.recycler.addItemDecoration(new SpaceItemDecoration(1, 16));
-        binding.recycler.post(() -> binding.recycler.scrollToPosition(adapter.getSelect()));
+        binding.container.removeAllViews();
+        LayoutInflater inflater = getLayoutInflater();
+        int gap = ResUtil.dp2px(6);
+        for (int i = 0; i < THREADS.size(); i++) {
+            TextView item = (TextView) inflater.inflate(com.fongmi.android.tv.R.layout.adapter_search_thread, binding.container, false);
+            LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, ResUtil.dp2px(56), 1f);
+            params.setMargins(gap, 0, gap, 0);
+            item.setLayoutParams(params);
+            String value = THREADS.get(i);
+            item.setText(value);
+            item.setSelected(i == index);
+            item.setOnClickListener(v -> onItemClick(value));
+            binding.container.addView(item);
+        }
     }
 
-    @Override
-    public void onItemClick(String item) {
+    private void onItemClick(String item) {
         ((Listener) requireActivity()).setSearchThreads(Integer.parseInt(item));
         dismiss();
     }
@@ -61,11 +74,20 @@ public class SearchThreadDialog extends BaseAlertDialog implements SearchThreadA
     @Override
     public void onStart() {
         super.onStart();
-        setWidth(0.5f);
-        // 弹窗背景与设置页同款渐变（星河霓虹）+ 四角圆角
         if (getDialog() != null && getDialog().getWindow() != null) {
-            getDialog().getWindow().setBackgroundDrawableResource(com.fongmi.android.tv.R.drawable.bg_dialog_search_thread);
+            Window window = getDialog().getWindow();
+            window.setBackgroundDrawableResource(com.fongmi.android.tv.R.drawable.bg_dialog_search_thread);
+            adjustWindow(window);
         }
+    }
+
+    /** 宽 62% 屏宽，高度按内容（一行按钮），水平垂直居中。 */
+    private void adjustWindow(Window window) {
+        WindowManager.LayoutParams params = window.getAttributes();
+        params.width = (int) (ResUtil.getScreenWidth() * 0.62f);
+        params.height = WindowManager.LayoutParams.WRAP_CONTENT;
+        params.gravity = Gravity.CENTER;
+        window.setAttributes(params);
     }
 
     public interface Listener {
