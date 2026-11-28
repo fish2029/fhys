@@ -54,7 +54,8 @@ public class SearchThreadDialog extends BaseAlertDialog {
         LayoutInflater inflater = getLayoutInflater();
         for (int i = 0; i < THREADS.size(); i++) {
             TextView item = (TextView) inflater.inflate(com.fongmi.android.tv.R.layout.adapter_search_thread, binding.container, false);
-            item.setLayoutParams(new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+            // 上下竖排五行，weight=1 等分铺满整个弹窗高度
+            item.setLayoutParams(new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
             String value = THREADS.get(i);
             item.setText(value);
             item.setSelected(i == index);
@@ -74,17 +75,12 @@ public class SearchThreadDialog extends BaseAlertDialog {
         if (getDialog() != null && getDialog().getWindow() != null) {
             Window window = getDialog().getWindow();
             window.setBackgroundDrawableResource(com.fongmi.android.tv.R.drawable.bg_dialog_search_thread);
-            adjustWindow(window);
+            WindowManager.LayoutParams params = window.getAttributes();
+            params.width = (int) (ResUtil.getScreenWidth() * 0.5f);
+            params.height = WindowManager.LayoutParams.WRAP_CONTENT;
+            params.gravity = Gravity.CENTER;
+            window.setAttributes(params);
         }
-    }
-
-    /** 宽 50% 屏宽，高度按内容（一行行单元格），水平垂直居中。 */
-    private void adjustWindow(Window window) {
-        WindowManager.LayoutParams params = window.getAttributes();
-        params.width = (int) (ResUtil.getScreenWidth() * 0.5f);
-        params.height = WindowManager.LayoutParams.WRAP_CONTENT;
-        params.gravity = Gravity.CENTER;
-        window.setAttributes(params);
     }
 
     public interface Listener {
