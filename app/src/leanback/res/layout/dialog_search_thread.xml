@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 搜索线程选择：五个按钮横排一行，铺满弹窗宽度 -->
+<!-- 搜索线程选择：五个按钮上下竖排，等分铺满整个弹窗（不留外边距） -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/container"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:paddingStart="16dp"
-    android:paddingTop="16dp"
-    android:paddingEnd="16dp"
-    android:paddingBottom="16dp" />
+    android:layout_height="match_parent"
+    android:orientation="vertical" />
